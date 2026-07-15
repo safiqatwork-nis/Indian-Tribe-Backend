@@ -1,0 +1,24 @@
+Array
+(
+    [name] => Test Product
+    [price] => 100
+    [category_id] => 1
+)
+Date: 2026-03-10 12:39:38
+Action: direct_insert
+RawInput: {"action":"direct_insert","user_id":"70","product_id":"91","quantity":1,"price":"160.00"}
+POST: []
+MergedData: {"action":"direct_insert","user_id":"70","product_id":"91","quantity":1,"price":"160.00"}
+
+Date: 2026-03-10 12:40:10
+Action: update_status
+RawInput: 
+POST: {"action":"update_status","order_id":"1004","status":"Pending"}
+MergedData: {"action":"update_status","order_id":"1004","status":"Pending"}
+
+Date: 2026-03-10 12:40:10
+Action: update_status
+RawInput: 
+POST: {"action":"update_status","order_id":"1004","status":"Pending"}
+MergedData: {"action":"update_status","order_id":"1004","status":"Pending"}
+
